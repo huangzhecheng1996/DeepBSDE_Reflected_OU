@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24711334.svg)](https://doi.org/10.5281/zenodo.24711334)
+
 # Deep BSDE Solver for Constrained Mean-Variance Portfolio Selection under Reflected Factor Dynamics
 
 This repository contains the open-source companion code for the paper. **"Constrained Mean-Variance Portfolio Selection under Reflected Factor Dynamics: Stochastic Riccati Equations, Neumann Problems, and a Deep Solver"**.
